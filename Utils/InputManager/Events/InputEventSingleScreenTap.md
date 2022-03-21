@@ -1,11 +1,12 @@
 **Inherits:** _[InputEventAction](https://docs.godotengine.org/en/stable/classes/class_inputeventaction.html) > [InputEvent](https://docs.godotengine.org/en/stable/classes/class_inputevent.html) > [Resource](https://docs.godotengine.org/en/stable/classes/class_resource.html) > [Reference](https://docs.godotengine.org/en/stable/classes/class_reference.html) > [Object](https://docs.godotengine.org/en/stable/classes/class_object.html)_  
 ## Description  
+ 
   
 ## Properties 
   
 | type | property | default value |  
 | ---- | -------- | ------------- |  
-| [Variant](https://docs.godotengine.org/en/stable/classes/class_variant.html) | [position](inputeventsinglescreentouch#position) | `Null` |  
+| [Variant](https://docs.godotengine.org/en/stable/classes/class_variant.html) | [position](inputeventsinglescreentap#position) | `Null` |  
   
 ## Methods 
   
