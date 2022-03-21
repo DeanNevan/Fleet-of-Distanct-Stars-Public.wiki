@@ -17,7 +17,7 @@
 | ----------- | ---------------- |  
 | [Variant](https://docs.godotengine.org/en/stable/classes/class_variant.html) | **[reset_all](teammanager#reset_all)**() |  
 | [Dictionary](https://docs.godotengine.org/en/stable/classes/class_dictionary.html) | **[get_teams](teammanager#get_teams)**() |  
-| [TeamLogic](teamlogic) | **[add_team](teammanager#add_team)**([int](https://docs.godotengine.org/en/stable/classes/class_int.html) _team_id, [String](https://docs.godotengine.org/en/stable/classes/class_string.html) _team_name) |  
+| [Team](team) | **[add_team](teammanager#add_team)**([int](https://docs.godotengine.org/en/stable/classes/class_int.html) _team_id, [String](https://docs.godotengine.org/en/stable/classes/class_string.html) _team_name) |  
 | [int](https://docs.godotengine.org/en/stable/classes/class_int.html) | **[remove_team](teammanager#remove_team)**([int](https://docs.godotengine.org/en/stable/classes/class_int.html) _team_id) |  
 | [Array](https://docs.godotengine.org/en/stable/classes/class_array.html) | **[get_relations_via_team](teammanager#get_relations_via_team)**([int](https://docs.godotengine.org/en/stable/classes/class_int.html) _team_id) |  
 | [int](https://docs.godotengine.org/en/stable/classes/class_int.html) | **[check_relation](teammanager#check_relation)**([int](https://docs.godotengine.org/en/stable/classes/class_int.html) _team1_id, [int](https://docs.godotengine.org/en/stable/classes/class_int.html) _team2_id) |  
@@ -61,7 +61,7 @@
   
 ---------
 ### add_team 
-- _[TeamLogic](teamlogic)_ **add_team**([int](https://docs.godotengine.org/en/stable/classes/class_int.html) _team_id, [String](https://docs.godotengine.org/en/stable/classes/class_string.html) _team_name) 
+- _[Team](team)_ **add_team**([int](https://docs.godotengine.org/en/stable/classes/class_int.html) _team_id, [String](https://docs.godotengine.org/en/stable/classes/class_string.html) _team_name) 
   
  添加队伍，_team_id传入-1将自动为新队伍编号
  若已达最大队伍数量，将返回null

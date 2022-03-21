@@ -7,8 +7,8 @@
   
 | type | property | default value |  
 | ---- | -------- | ------------- |  
-| [int](https://docs.godotengine.org/en/stable/classes/class_int.html) | [team_id](teamlogic#team_id) | `-1` |  
-| [String](https://docs.godotengine.org/en/stable/classes/class_string.html) | [team_name](teamlogic#team_name) | `"@sDefaultTeamName"` |  
+| [int](https://docs.godotengine.org/en/stable/classes/class_int.html) | [team_id](team#team_id) | `-1` |  
+| [String](https://docs.godotengine.org/en/stable/classes/class_string.html) | [team_name](team#team_name) | `"@sDefaultTeamName"` |  
   
 ## Properties Descriptions  
   
