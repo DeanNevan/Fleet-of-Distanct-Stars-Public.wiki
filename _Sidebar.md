@@ -18,3 +18,5 @@
        [InputEventSingleScreenDrag](InputEventSingleScreenDrag)  
        [InputEventSingleScreenTap](InputEventSingleScreenTap)  
        [InputEventSingleScreenTouch](InputEventSingleScreenTouch)  
+  - **Manager**  
+     [TeamManager](TeamManager)  
