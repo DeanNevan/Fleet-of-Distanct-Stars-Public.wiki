@@ -15,7 +15,10 @@
   
 | return type | method signature |  
 | ----------- | ---------------- |  
+| [Variant](https://docs.godotengine.org/en/stable/classes/class_variant.html) | **[reset_all](teammanager#reset_all)**() |  
 | [Variant](https://docs.godotengine.org/en/stable/classes/class_variant.html) | **[add_entity](entitymanager#add_entity)**([Entity](entity) _entity) |  
+| [int](https://docs.godotengine.org/en/stable/classes/class_int.html) | **[remove_entity](entitymanager#remove_entity)**([int](https://docs.godotengine.org/en/stable/classes/class_int.html) _entity_id) |  
+| [Entity](entity) | **[get_entity_via_id](entitymanager#get_entity_via_id)**([int](https://docs.godotengine.org/en/stable/classes/class_int.html) _entity_id) |  
   
 ## Properties Descriptions  
   
@@ -37,8 +40,23 @@
 ---------
 ## Method Descriptions  
   
+### reset_all 
+- _[Variant](https://docs.godotengine.org/en/stable/classes/class_variant.html)_ **reset_all**() 
+  
+  
+---------
 ### add_entity 
 - _[Variant](https://docs.godotengine.org/en/stable/classes/class_variant.html)_ **add_entity**([Entity](entity) _entity) 
+  
+  
+---------
+### remove_entity 
+- _[int](https://docs.godotengine.org/en/stable/classes/class_int.html)_ **remove_entity**([int](https://docs.godotengine.org/en/stable/classes/class_int.html) _entity_id) 
+  
+  
+---------
+### get_entity_via_id 
+- _[Entity](entity)_ **get_entity_via_id**([int](https://docs.godotengine.org/en/stable/classes/class_int.html) _entity_id) 
   
   
 ---------

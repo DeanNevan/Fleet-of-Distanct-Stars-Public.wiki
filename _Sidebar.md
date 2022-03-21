@@ -3,13 +3,12 @@
 **Quick Reference**- **Entity**  
    [Entity](Entity)  
    [EntityHitBox](EntityHitBox)  
+   [EntityShip](EntityShip)  
 - **Utils**  
    [Team](Team)  
   - **Camera**  
     - **RTSCamera**  
        [CameraController](CameraController)  
-  - **Logic**  
-     [Ship](Ship)  
   - **InputManager**  
     - **Events**  
        [InputEventMultiScreenDrag](InputEventMultiScreenDrag)  
@@ -29,3 +28,6 @@
      [ModulePower](ModulePower)  
      [ModuleSystem](ModuleSystem)  
      [ModuleWeapon](ModuleWeapon)  
+  - **Res**  
+     [Res](Res)  
+     [ResShip](ResShip)  

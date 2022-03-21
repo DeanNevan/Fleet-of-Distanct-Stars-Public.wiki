@@ -1,5 +1,7 @@
 **Inherits:** _[Object](https://docs.godotengine.org/en/stable/classes/class_object.html)_  
+**Inherited by:** _[ResShip](resship)_  
+  
 ## Description  
  
- 关于游戏中舰船的逻辑内容
+ 游戏资源数据对象
   
