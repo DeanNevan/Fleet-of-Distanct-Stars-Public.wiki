@@ -1,10 +1,6 @@
 [Home](Home)
 
-**Quick Reference**- **Entity**  
-   [Entity](Entity)  
-   [EntityHitBox](EntityHitBox)  
-   [EntityShip](EntityShip)  
-- **Utils**  
+**Quick Reference**- **Utils**  
    [Team](Team)  
   - **Camera**  
     - **RTSCamera**  
@@ -31,3 +27,7 @@
   - **Res**  
      [Res](Res)  
      [ResShip](ResShip)  
+  - **Entity**  
+     [Entity](Entity)  
+     [EntityHitBox](EntityHitBox)  
+     [EntityShip](EntityShip)  
