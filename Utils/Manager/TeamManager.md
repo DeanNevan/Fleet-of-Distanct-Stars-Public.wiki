@@ -51,9 +51,6 @@
 ### reset_all 
 - _[Variant](https://docs.godotengine.org/en/stable/classes/class_variant.html)_ **reset_all**() 
   
- Called every frame. 'delta' is the elapsed time since the previous frame.
-func _process(delta):
-	pass
  重置队伍和关系
   
 ---------
