@@ -9,6 +9,7 @@
      [Module](Module)  
      [Ship](Ship)  
      [SpaceEntity](SpaceEntity)  
+     [TeamLogic](TeamLogic)  
   - **InputManager**  
     - **Events**  
        [InputEventMultiScreenDrag](InputEventMultiScreenDrag)  
